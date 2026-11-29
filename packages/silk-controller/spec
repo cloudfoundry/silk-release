@@ -49,6 +49,7 @@ files:
   - code.cloudfoundry.org/vendor/github.com/cloudfoundry/sonde-go/events/*.go # gosub-main-module
   - code.cloudfoundry.org/vendor/github.com/go-gorp/gorp/v3/*.go # gosub-main-module
   - code.cloudfoundry.org/vendor/github.com/go-sql-driver/mysql/*.go # gosub-main-module
+  - code.cloudfoundry.org/vendor/github.com/go-sql-driver/mysql/internal/compression/*.go # gosub-main-module
   - code.cloudfoundry.org/vendor/github.com/jmoiron/sqlx/*.go # gosub-main-module
   - code.cloudfoundry.org/vendor/github.com/jmoiron/sqlx/reflectx/*.go # gosub-main-module
   - code.cloudfoundry.org/vendor/github.com/lib/pq/*.go # gosub-main-module

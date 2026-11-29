@@ -59,6 +59,7 @@ files:
   - code.cloudfoundry.org/vendor/github.com/cloudfoundry/sonde-go/events/*.go # gosub-main-module
   - code.cloudfoundry.org/vendor/github.com/coreos/go-iptables/iptables/*.go # gosub-main-module
   - code.cloudfoundry.org/vendor/github.com/go-sql-driver/mysql/*.go # gosub-main-module
+  - code.cloudfoundry.org/vendor/github.com/go-sql-driver/mysql/internal/compression/*.go # gosub-main-module
   - code.cloudfoundry.org/vendor/github.com/google/shlex/*.go # gosub-main-module
   - code.cloudfoundry.org/vendor/github.com/hashicorp/errwrap/*.go # gosub-main-module
   - code.cloudfoundry.org/vendor/github.com/hashicorp/go-multierror/*.go # gosub-main-module
