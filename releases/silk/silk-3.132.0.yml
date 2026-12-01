@@ -1,0 +1,121 @@
+name: silk
+version: 3.132.0
+commit_hash: c1d41490
+uncommitted_changes: false
+jobs:
+- name: iptables-logger
+  version: f6907e70ed23b0fa6df6f3dd999d8c50eacb6a5e5d624e686931ec50d5e915bd
+  fingerprint: f6907e70ed23b0fa6df6f3dd999d8c50eacb6a5e5d624e686931ec50d5e915bd
+  sha1: sha256:e9c4a462ea468ecf5920fea8a1ff99eb844bf8fdc31b8a78d30a55dd308eaa94
+  packages:
+  - iptables-logger
+- name: netmon
+  version: e192440c7e7f27245a794c69839243c746b499d3b6db840cc4580d3ed3fed915
+  fingerprint: e192440c7e7f27245a794c69839243c746b499d3b6db840cc4580d3ed3fed915
+  sha1: sha256:3eeb482a57a987d57014eb876afec8b456676d8336c7d5066e0eb57af763fe2f
+  packages:
+  - netmon
+  - silk-ctl-utils
+- name: silk-cni
+  version: f38bb336d93337a6e28ac8d04b7e12ca831083e94e3aaf8e4ba7f2a1d904aac6
+  fingerprint: f38bb336d93337a6e28ac8d04b7e12ca831083e94e3aaf8e4ba7f2a1d904aac6
+  sha1: sha256:6814ea8b9fa6b340a10fe3526b474ed03cd54bb00992c3635a9c0a3b1311d790
+  packages:
+  - silk-cni
+- name: silk-controller
+  version: ed01214669310c61f58b8f220f30b47eedbef5bb7fc8f139ccb8bc4ed26db4b7
+  fingerprint: ed01214669310c61f58b8f220f30b47eedbef5bb7fc8f139ccb8bc4ed26db4b7
+  sha1: sha256:47fa467ef652092d6a502e1b0129df2565765573ba82cd25dac8f85c5859cf43
+  packages:
+  - silk-controller
+  - silk-ctl-utils
+- name: silk-daemon
+  version: 45cb028d75b98268a639b11f9cd3be8e691f27185417aa775422e5c89d435ec9
+  fingerprint: 45cb028d75b98268a639b11f9cd3be8e691f27185417aa775422e5c89d435ec9
+  sha1: sha256:a0e3f3d78614af0f5af6fe68ae7066a38647c4fe64928e7a8661cac8b67dad15
+  packages:
+  - silk-daemon
+  - silk-ctl-utils
+  - silk-healthchecker
+- name: silk-datastore-syncer
+  version: e0b5465c31989d338f77408c23117ab531312dc7bf8037a657b4c589906bd030
+  fingerprint: e0b5465c31989d338f77408c23117ab531312dc7bf8037a657b4c589906bd030
+  sha1: sha256:b0d9147af3e0abe073458944c6832deee361dd5228db9f0d265fbdf33aa67ebc
+  packages:
+  - silk-datastore-syncer
+- name: vxlan-policy-agent
+  version: 5b8a000d4c70843ec519f65d2ce6b6044a51f1564961dac356b97644a8dda7e5
+  fingerprint: 5b8a000d4c70843ec519f65d2ce6b6044a51f1564961dac356b97644a8dda7e5
+  sha1: sha256:74599f79b1246bb8a40c18b85e6d34443d32182d853b2c4c373772ddb468aa9d
+  packages:
+  - vxlan-policy-agent
+  - silk-ctl-utils
+packages:
+- name: golang-1.27-linux
+  version: 0bfb0224be90b70e2a6bdc7f355dc65ef1734d6813a9686e7fa63e4c2e4ee21b
+  fingerprint: 0bfb0224be90b70e2a6bdc7f355dc65ef1734d6813a9686e7fa63e4c2e4ee21b
+  sha1: sha256:6c998093815bb9a1538a4e730ac42382d5d04b6ea4036d77e1d25141bce6987f
+  dependencies: []
+- name: iptables-logger
+  version: c92ae4e3c740a50803f63e67e22947d701473776116fa5f3d7581c0c164c08b7
+  fingerprint: c92ae4e3c740a50803f63e67e22947d701473776116fa5f3d7581c0c164c08b7
+  sha1: sha256:44583f9978f0896e3889043a84fe96195f2b49cdf74e54393d564d3fbfcd4147
+  dependencies:
+  - golang-1.27-linux
+- name: netmon
+  version: c4bf191e85b14d9703aba706c7bb2a1d88577d72b6e4a397b87298dbcd090545
+  fingerprint: c4bf191e85b14d9703aba706c7bb2a1d88577d72b6e4a397b87298dbcd090545
+  sha1: sha256:8eec39a53f89272754d086a46c4d9e7b06a84a8ff809e9ae446741cd4b80ccf1
+  dependencies:
+  - golang-1.27-linux
+- name: silk-cni
+  version: 4525514d812256f5b1c0c5a8e15f4ac0983cee26fdf96daf762e0cf25051a975
+  fingerprint: 4525514d812256f5b1c0c5a8e15f4ac0983cee26fdf96daf762e0cf25051a975
+  sha1: sha256:5c33109f8c008a53fbd6b3ff7a76987e93116a530228827c6574210f5ead2100
+  dependencies:
+  - golang-1.27-linux
+- name: silk-controller
+  version: da2b92b42959510b099566704e02143b86d7103dc0009d82626f407ae1245ce3
+  fingerprint: da2b92b42959510b099566704e02143b86d7103dc0009d82626f407ae1245ce3
+  sha1: sha256:51c69acea11bbe41d74cae3067fd7516c8ac5368aa386a1accb672f1038b72cb
+  dependencies:
+  - golang-1.27-linux
+- name: silk-ctl-utils
+  version: fa25f937c41627ffc30dc7346c4a808232e7637788153d243015f599d4138989
+  fingerprint: fa25f937c41627ffc30dc7346c4a808232e7637788153d243015f599d4138989
+  sha1: sha256:255638ddbe313c72f2382796968e8bb56be70fd45b01dddc410a46f6203e3b29
+  dependencies: []
+- name: silk-daemon
+  version: 71b09951d6739921ca09f86960735abf837ade5e7cba638e2b1c33d04df62aa7
+  fingerprint: 71b09951d6739921ca09f86960735abf837ade5e7cba638e2b1c33d04df62aa7
+  sha1: sha256:11e2b5d970157f2cd6634035c98f4eb47e801ec0181b4d14a2f1ac2b9b0ca7bf
+  dependencies:
+  - golang-1.27-linux
+- name: silk-datastore-syncer
+  version: b6a6f9c87d9bd4bd689233f319a7beb45650bfeaa3cf8aa858eb0ce9acf61164
+  fingerprint: b6a6f9c87d9bd4bd689233f319a7beb45650bfeaa3cf8aa858eb0ce9acf61164
+  sha1: sha256:718840e73272951e2364bf2500735dddd4899710ade07599461fc40227b9ddbd
+  dependencies:
+  - golang-1.27-linux
+- name: silk-golang-1.27-linux
+  version: 0bfb0224be90b70e2a6bdc7f355dc65ef1734d6813a9686e7fa63e4c2e4ee21b
+  fingerprint: 0bfb0224be90b70e2a6bdc7f355dc65ef1734d6813a9686e7fa63e4c2e4ee21b
+  sha1: sha256:6c998093815bb9a1538a4e730ac42382d5d04b6ea4036d77e1d25141bce6987f
+  dependencies: []
+- name: silk-healthchecker
+  version: d2eee583614bab684a2ed959c47b7002d5108d2ca40e050700122c65442b50de
+  fingerprint: d2eee583614bab684a2ed959c47b7002d5108d2ca40e050700122c65442b50de
+  sha1: sha256:d35ee092a246b0a52cdab14415bdafa7d64a74e0a50bb5c8c129ed5a2a20e977
+  dependencies:
+  - silk-golang-1.27-linux
+- name: vxlan-policy-agent
+  version: 1ca971752f27559fdb867503842459899200dea2251aaa76a7bf9f5dcdcb15e9
+  fingerprint: 1ca971752f27559fdb867503842459899200dea2251aaa76a7bf9f5dcdcb15e9
+  sha1: sha256:62ddd5bc8b35df83c5eb9f3aa04667ba65c9c10ca155f8d18cbc0ff549375323
+  dependencies:
+  - golang-1.27-linux
+license:
+  version: 3825f8fb1942bc00b1527f432019c04f8e9c6f236c4678b7a40b049595a6ef25
+  fingerprint: 3825f8fb1942bc00b1527f432019c04f8e9c6f236c4678b7a40b049595a6ef25
+  sha1: sha256:4cc8ed30da2f0313a633ac0a08a485f1d3b6edd86c216ea25dd446594e3922f2
+no_compression: false
